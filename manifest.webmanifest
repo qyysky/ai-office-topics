@@ -1,9 +1,9 @@
 {
   "id": "./",
-  "name": "AI 办公选题工作台",
+  "name": "AI 多赛道选题工作台",
   "short_name": "AI 选题",
   "lang": "zh-CN",
-  "description": "每天更新的 AI 办公提效选题与案例",
+  "description": "每天更新办公、视频、设计、编程四个赛道的 AI 选题与案例",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

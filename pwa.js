@@ -6,7 +6,7 @@
   let deferred;
   const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   function updateStatus() {
-    const date = new Date(window.DATA?.generated);
+    const date = new Date((window.CURRENT_DATA||window.DATA)?.generated);
     const stamp = Number.isNaN(date.getTime()) ? '时间待确认' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(date);
     status.textContent = `${navigator.onLine ? '数据更新于' : '离线 · 显示已保存内容'} ${stamp}（北京时间）`;
     refresh.disabled = !navigator.onLine;
@@ -20,7 +20,7 @@
   });
   document.getElementById('close-install').addEventListener('click', () => dialog.close());
   refresh.addEventListener('click', () => location.reload());
-  addEventListener('online',updateStatus);addEventListener('offline',updateStatus);
+  addEventListener('trackchange',updateStatus);addEventListener('online',updateStatus);addEventListener('offline',updateStatus);
   updateStatus();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {
     document.getElementById('offline-note').textContent='当前浏览器未启用离线保存；仍可联网浏览。';

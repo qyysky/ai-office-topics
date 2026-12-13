@@ -1,0 +1,373 @@
+[
+  {
+    "id": "office",
+    "name": "AI 办公提效",
+    "yt": [
+      "ChatGPT Excel tutorial",
+      "AI office PowerPoint productivity tutorial"
+    ],
+    "tt": [
+      "AI office productivity",
+      "ChatGPT Excel"
+    ],
+    "rd": "AI Excel",
+    "angles": [
+      [
+        "excel",
+        [
+          "excel",
+          "spreadsheet"
+        ],
+        [
+          "AI 写的 Excel 公式，为什么看着对却算错？",
+          "同事发来一张乱表：用 AI 整理并核对"
+        ],
+        "演示输入表、操作步骤、行数及合计校验。"
+      ],
+      [
+        "ppt",
+        [
+          "powerpoint",
+          "presentation",
+          "slides",
+          "ppt",
+          "diapositiv"
+        ],
+        [
+          "从一页材料到汇报 PPT，哪些地方还得改？",
+          "你的 PPT 没有 AI 入口？先核对版本和权限"
+        ],
+        "展示入口、材料、大纲、编辑和导出，核实版本。"
+      ],
+      [
+        "writing",
+        [
+          "email",
+          "writing",
+          "report",
+          "document",
+          "word"
+        ],
+        [
+          "AI 写的邮件太像套话？把结论放到第一句",
+          "周报每周重写？做成可复用的输入模板"
+        ],
+        "同一材料对比修改前后，检查事实和语气。"
+      ],
+      [
+        "workflow",
+        [
+          "workflow",
+          "productivity",
+          "work ",
+          "office",
+          "automate",
+          "automation",
+          "skills"
+        ],
+        [
+          "别只收藏 AI 工具：完整跑通一个办公任务",
+          "同一个任务再做一遍，AI 流程还能稳定复用吗？"
+        ],
+        "记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。"
+      ],
+      [
+        "meeting",
+        [
+          "meeting",
+          "notes",
+          "summary",
+          "minutes"
+        ],
+        [
+          "会后别只交纪要：整理成负责人和截止日期",
+          "AI 总结漏了关键决定？用原文逐项核对"
+        ],
+        "用模拟会议材料核查决定、任务与缺失信息。"
+      ]
+    ]
+  },
+  {
+    "id": "video",
+    "name": "AI 视频与自媒体",
+    "yt": [
+      "AI video generation tutorial",
+      "AI video editing content creation tutorial"
+    ],
+    "tt": [
+      "AI video tutorial",
+      "AI video editing"
+    ],
+    "rd": "AI video",
+    "angles": [
+      [
+        "generation",
+        [
+          "video",
+          "视频",
+          "text to video",
+          "image to video",
+          "kling",
+          "sora",
+          "veo",
+          "seedance"
+        ],
+        [
+          "一张图变成短片：完整展示 AI 视频生成过程",
+          "同一个镜头换三种提示，AI 视频差别在哪里？"
+        ],
+        "记录素材、提示、生成次数和最终镜头；不承诺一次成功。"
+      ],
+      [
+        "editing",
+        [
+          "edit",
+          "剪辑",
+          "capcut",
+          "premiere",
+          "cut"
+        ],
+        [
+          "AI 自动剪辑能直接交稿吗？逐项检查成片",
+          "把长视频剪成短视频，哪些步骤能交给 AI？"
+        ],
+        "对比剪辑前后，检查叙事、节奏、错切和字幕。"
+      ],
+      [
+        "avatar",
+        [
+          "avatar",
+          "digital human",
+          "heygen",
+          "talking",
+          "数字人"
+        ],
+        [
+          "数字人口播怎么减少违和感？同稿实测",
+          "同一句台词换三种表达，数字人效果差多少？"
+        ],
+        "使用授权形象和原创台词，对比口型、停顿和声音。"
+      ],
+      [
+        "story",
+        [
+          "story",
+          "storyboard",
+          "cinematic",
+          "film",
+          "short",
+          "故事",
+          "分镜"
+        ],
+        [
+          "先做分镜再生成：一条 AI 短片如何衔接镜头",
+          "AI 短片人物总变脸？把一致性问题拆开测试"
+        ],
+        "展示原创分镜、参考素材和连续镜头；记录失败例子。"
+      ],
+      [
+        "creator",
+        [
+          "content",
+          "youtube",
+          "tiktok",
+          "creator",
+          "social",
+          "workflow",
+          "自媒体"
+        ],
+        [
+          "AI 自媒体流程实测：从选题到可发布成片",
+          "别只看演示：做完一条 AI 视频到底要几步？"
+        ],
+        "用一个原创主题跑完整流程，记录时间、成本与人工修改。"
+      ]
+    ]
+  },
+  {
+    "id": "design",
+    "name": "AI 绘画与设计",
+    "yt": [
+      "AI image generation design tutorial",
+      "AI product photography poster design tutorial"
+    ],
+    "tt": [
+      "AI image design tutorial",
+      "AI product photography"
+    ],
+    "rd": "AI image",
+    "angles": [
+      [
+        "image",
+        [
+          "image",
+          "midjourney",
+          "flux",
+          "dall",
+          "illustration",
+          "图片",
+          "绘画"
+        ],
+        [
+          "同一份需求换三种提示，AI 配图差在哪里？",
+          "AI 生图之后怎么改：从草图到可用配图"
+        ],
+        "对比构图、细节、修改过程和实际用途。"
+      ],
+      [
+        "poster",
+        [
+          "poster",
+          "design",
+          "canva",
+          "海报",
+          "graphic"
+        ],
+        [
+          "AI 海报看着漂亮，文字和排版真的能用吗？",
+          "从一句需求到宣传海报：哪些部分需要重做？"
+        ],
+        "验证标题可读性、信息层级、尺寸与可编辑性。"
+      ],
+      [
+        "product",
+        [
+          "product",
+          "photography",
+          "commercial",
+          "商品",
+          "产品"
+        ],
+        [
+          "一张产品图做三套场景：AI 商品图实测",
+          "AI 商品图最容易改错什么？先检查这些细节"
+        ],
+        "使用自有或授权产品图，检查标识、比例和产品结构。"
+      ],
+      [
+        "consistency",
+        [
+          "character",
+          "consistent",
+          "reference",
+          "style",
+          "角色",
+          "一致"
+        ],
+        [
+          "同一个角色生成多张图，怎样检查一致性？",
+          "参考图到底控制了什么？用同一角色做对照"
+        ],
+        "对比五官、服装、比例与场景变化，标出不一致处。"
+      ],
+      [
+        "retouch",
+        [
+          "edit",
+          "retouch",
+          "photoshop",
+          "background",
+          "remove",
+          "修图"
+        ],
+        [
+          "AI 修图看不出痕迹？放大细节再判断",
+          "换背景之后哪里穿帮？实测光影和边缘"
+        ],
+        "对比边缘、反光、阴影和细节，不夸大修复能力。"
+      ]
+    ]
+  },
+  {
+    "id": "coding",
+    "name": "AI 编程与自动化",
+    "yt": [
+      "AI coding tutorial Claude Code Cursor",
+      "AI agents automation workflow tutorial"
+    ],
+    "tt": [
+      "AI coding tutorial",
+      "AI automation workflow"
+    ],
+    "rd": "AI coding",
+    "angles": [
+      [
+        "coding",
+        [
+          "code",
+          "coding",
+          "cursor",
+          "codex",
+          "program",
+          "编程"
+        ],
+        [
+          "用 AI 做一个小工具：从需求到真正运行",
+          "AI 写完代码不等于能用：用测试找出问题"
+        ],
+        "展示环境、代码、运行结果和失败修复，避免只展示生成过程。"
+      ],
+      [
+        "agent",
+        [
+          "agent",
+          "智能体",
+          "multi-agent"
+        ],
+        [
+          "AI 智能体如何完成一个实际任务？完整记录",
+          "一个智能体够不够？用同一任务对比流程"
+        ],
+        "明确输入、工具权限、停止条件和人工验收点。"
+      ],
+      [
+        "automation",
+        [
+          "automat",
+          "workflow",
+          "n8n",
+          "make.com",
+          "zapier",
+          "自动化"
+        ],
+        [
+          "把重复操作做成自动化：从触发到结果检查",
+          "自动化流程失败怎么办？补上重试和告警"
+        ],
+        "使用模拟数据演示触发、处理、错误分支及结果校验。"
+      ],
+      [
+        "app",
+        [
+          "app",
+          "website",
+          "web",
+          "build",
+          "vibe",
+          "网站"
+        ],
+        [
+          "零基础用 AI 做网页：完成部署才算结束",
+          "AI 生成的应用能上手机吗？从页面到实际使用"
+        ],
+        "演示需求、界面、测试、部署与移动端使用，记录门槛。"
+      ],
+      [
+        "debug",
+        [
+          "debug",
+          "error",
+          "test",
+          "fix",
+          "bug",
+          "报错"
+        ],
+        [
+          "AI 修复报错为什么越修越乱？先做最小复现",
+          "让 AI 改代码前，先把验收条件写清楚"
+        ],
+        "展示可复现错误、修改差异和回归测试。"
+      ]
+    ]
+  }
+]

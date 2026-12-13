@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Run offline regression checks
+        run: python -B scripts/test_refresh.py
       - name: Install pinned data CLI
         run: npm install -g @monid-ai/cli@0.2.0
       - name: Refresh free data

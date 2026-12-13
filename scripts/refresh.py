@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 NOW = datetime.now(ZoneInfo('Asia/Shanghai'))
 RUNS = []
 SCHEMAS = {}
+TRACKS = json.loads((ROOT / "scripts/tracks.json").read_text())
+class PolicyError(RuntimeError): pass
 # Human-reviewed editorial angles, selected only when matching current evidence exists.
 ANGLES = [
  ('excel', ['excel', 'spreadsheet'], ['AI 写的 Excel 公式，为什么看着对却算错？', '同事发来一张乱表：用 AI 整理并核对'], '演示输入表、操作步骤、行数及合计校验。'),
@@ -31,19 +33,19 @@ def free_schema(endpoint):
         d = cli(['inspect', '-p', 'sft', '-e', endpoint, '-j'])
         price = d.get('price', {})
         if price.get('type') != 'PER_CALL' or price.get('amount', {}).get('value') != 0:
-            raise RuntimeError('Refusing a nonzero or unknown endpoint price: ' + endpoint)
+            raise PolicyError('Refusing a nonzero or unknown endpoint price: ' + endpoint)
         SCHEMAS[endpoint] = d
     return SCHEMAS[endpoint]['input']['body']
 
 def run(endpoint, body):
-    if len(RUNS) >= 16:
-        raise RuntimeError('Daily call cap reached')
+    if len(RUNS) >= 32:
+        raise PolicyError('Daily call cap reached')
     schema = free_schema(endpoint)
     if set(body) - set(schema['properties']) or set(schema.get('required', [])) - set(body):
         raise RuntimeError('Endpoint schema changed')
+    RUNS.append({'p': 'Simple Free Tools', 'e': endpoint, 's': None, 'c': 0, 't': NOW.isoformat()})
     d = cli(['run', '-p', 'sft', '-e', endpoint, '-i', json.dumps(body), '-j'])
     rid = d.get('runId')
-    RUNS.append({'p': 'Simple Free Tools', 'e': endpoint, 's': None, 'c': 0, 't': NOW.isoformat()})
     for _ in range(24):
         if d.get('status') in ('COMPLETED', 'FAILED', 'BLOCKED', 'STOPPED', 'TIMED_OUT'):
             break
@@ -56,7 +58,7 @@ def run(endpoint, body):
     cost = d.get('cost', d.get('billing', {}).get('reportedCost', {}))
     value = cost.get('value', 0) if isinstance(cost, dict) else 0
     if value != 0:
-        raise RuntimeError('Unexpected nonzero billing; stopping')
+        raise PolicyError('Unexpected nonzero billing; stopping')
     if d.get('status') != 'COMPLETED' or http != 200:
         raise RuntimeError('Data run did not complete successfully: ' + endpoint)
     output = d.get('output')
@@ -66,10 +68,10 @@ def run(endpoint, body):
     (TMP / f'run-{len(RUNS)}.json').write_text(json.dumps(output))
     return output
 
-def groups(v):
+def groups(v, angles=ANGLES):
     txt = (' ' + (v.get('title') or '') + ' ' + (v.get('text') or '') + ' ').lower()
-    ai = any(t in txt for t in [' ai ', 'chatgpt', 'claude', 'copilot', 'gemini', 'notebooklm', 'inteligencia artificial', ' ia '])
-    return [g[0] for g in ANGLES if ai and any(t in txt for t in g[1])]
+    ai = any(t in txt for t in [' ai ', 'chatgpt', 'claude', 'copilot', 'gemini', 'notebooklm', 'inteligencia artificial', ' ia ', 'midjourney', 'flux', 'dall-e', 'kling', 'sora', 'veo', 'seedance', 'heygen', 'cursor', 'codex', '人工智能'])
+    return [g[0] for g in angles if ai and any(t in txt for t in g[1])]
 
 def safe_url(url):
     u = urlparse(url or '')
@@ -80,91 +82,106 @@ def metric(v, key):
     n = v.get(key)
     return n if isinstance(n, (int,float)) and math.isfinite(n) and n >= 0 else None
 
-def norm(v, q, platform):
+def norm(v, q, platform, angles=ANGLES):
     a = v.get('author') or {}; a = a if isinstance(a,dict) else {}
     return {'id':str(v.get('id','')), 'title':v.get('title') or (v.get('text') or '')[:160],
             'text':(v.get('text') or '')[:160], 'ch':a.get('displayName') or a.get('handle') or '',
             'author':a.get('handle') or '', 'views':metric(v,'views'), 'likes':metric(v,'likes'),
             'dur':metric(v,'durationSeconds'), 'date':(v.get('postedAt') or '')[:10],
-            'url':safe_url(v.get('url')), 'q':q, 'groups':groups(v), 'platform':platform}
+            'url':safe_url(v.get('url')), 'q':q, 'groups':groups(v, angles), 'platform':platform}
 
-def build():
-    yt, tt, rd = {}, {}, {}
-    raw_counts = {'YouTube':0,'TikTok':0,'Reddit':0}
-    for q in ['ChatGPT Excel tutorial', 'AI PowerPoint presentation tutorial', 'AI office productivity tutorial']:
-        d=run('/free/youtube/search',{'query':q,'limit':10})
-        for v in d.get('videos',[]):
-            raw_counts['YouTube']+=1
-            n=norm(v,q,'YouTube')
-            if n['groups'] and n['url'] and n['views'] is not None: yt[n['id']]=n
-    for q in ['ChatGPT Excel','AI presentation tutorial','AI productivity work']:
-        d=run('/free/tiktok/search',{'query':q,'limit':10,'postedWithin':'last-6-months','sortBy':'most-liked'})
-        for v in d.get('videos',[]):
-            raw_counts['TikTok']+=1
-            n=norm(v,q,'TikTok')
-            if n['groups'] and n['url'] and n['views'] is not None: tt[n['id']]=n
-    for q in ['AI Excel','ChatGPT work']:
-        d=run('/free/reddit/search',{'query':q,'limit':10,'postedWithin':'this-year'})
-        for v in d.get('posts',[]):
-            raw_counts['Reddit']+=1
-            if groups(v) and safe_url(v.get('url')):
-                rd[v['id']]={'title':v['title'],'sub':v.get('subreddit'),'likes':v.get('likes'), 'comments':v.get('comments'),'url':v['url']}
-    if len(yt)<10 or len(tt)<3 or len(rd)<3:
-        raise RuntimeError('Insufficient relevant data; keeping previous publication')
-    ch=run('/free/youtube/channel-videos',{'channel':'@KevinStratvert','limit':10})
-    channel=[norm(v,'channel','YouTube') for v in ch.get('videos',[]) if safe_url(v.get('url')) and metric(v,'views') is not None]
-    comments={}
-    for v in sorted(yt.values(),key=lambda x:x['views'],reverse=True)[:3]:
-        d=run('/free/youtube/comments',{'video':v['id'],'limit':20})
-        cs=d.get('comments',[])
-        # Compact excerpts: combined maximum 24 words per source video.
-        excerpts=[]; remaining=24
-        for c in sorted(cs,key=lambda c:c.get('likes') or 0,reverse=True)[:3]:
-            words=(c.get('text') or '').split()[:min(8,remaining)];remaining-=len(words)
-            excerpts.append({'t':' '.join(words)+' …','l':c.get('likes') or 0})
-        comments[v['id']]=excerpts
-    # Compare only identical video IDs/platforms from consecutive successful snapshots.
-    old_html=(ROOT/'index.html').read_text()
-    match=re.search(r'window.DATA=(.*?);</script>',old_html,re.S)
-    if not match:raise RuntimeError('Template data marker missing')
-    previous=json.loads(match.group(1)); prev={v['url']:v for k in ['yt','tt'] for v in previous.get(k,[])}
-    all_v=list(yt.values())+list(tt.values())
-    deltas=[(v['views']-prev[v['url']]['views'],v) for v in all_v if v['url'] in prev and isinstance(prev[v['url']].get('views'),(int,float))]
-    top=sorted(yt.values(),key=lambda v:v['views'],reverse=True)[0]
-    findings=[{'h':f'本次保留 {len(yt)} 条 YouTube、{len(tt)} 条 TikTok、{len(rd)} 条 Reddit 样本。','p':f'原始返回 {raw_counts}。按关键词规则去重筛选，可能存在误判；不是全网热榜。'},
-              {'h':'YouTube 样本最高累计播放','p':f'{top["title"]}：{top["views"]:,} 次，发布于 {top["date"] or "未知日期"}。来源：{top["url"]}'},
-              {'h':'每日规则更新，不冒充模型深度分析。','p':'选题由预设编辑角度匹配当天样本生成；相关样本不证明标题或演示方案已被验证。字幕不在每日流程采集范围内。'}]
+def collect_track(config, previous):
+    name=config['name']; angles=config['angles']; start=len(RUNS); notes=[]
+    yt,tt,rd={},{},{}
+    raw_counts={'YouTube':0,'TikTok':0,'Reddit':0}
+    def optional(endpoint,body):
+        try:return run(endpoint,body)
+        except PolicyError:raise
+        except (RuntimeError,subprocess.TimeoutExpired):
+            notes.append(endpoint+' 未完成，本次对应数据缺失。')
+            return {}
+    for q in config['yt']:
+        result=run('/free/youtube/search',{'query':q,'limit':10})
+        for v in result.get('videos',[]):
+            raw_counts['YouTube']+=1;n=norm(v,q,'YouTube',angles)
+            if n['groups'] and n['url'] and n['views'] is not None:yt[n['id']]=n
+    if len(yt)<3:raise RuntimeError('Insufficient YouTube evidence')
+    q=config['tt'][NOW.toordinal()%len(config['tt'])]
+    result=optional('/free/tiktok/search',{'query':q,'limit':10,'postedWithin':'last-6-months','sortBy':'most-liked'})
+    for v in result.get('videos',[]):
+        raw_counts['TikTok']+=1;n=norm(v,q,'TikTok',angles)
+        if n['groups'] and n['url'] and n['views'] is not None:tt[n['id']]=n
+    result=optional('/free/reddit/search',{'query':config['rd'],'limit':10,'postedWithin':'this-year'})
+    for v in result.get('posts',[]):
+        raw_counts['Reddit']+=1
+        if groups(v,angles) and safe_url(v.get('url')):
+            rd[v['id']]={'title':v.get('title') or '', 'sub':v.get('subreddit'),'likes':v.get('likes'),'comments':v.get('comments'),'url':v['url']}
+    top=max(yt.values(),key=lambda v:v['views']);comments={}
+    result=optional('/free/youtube/comments',{'video':top['id'],'limit':20})
+    if result:
+        cs=sorted(result.get('comments',[]),key=lambda c:c.get('likes') or 0,reverse=True)[:3]
+        comments[top['id']]=[{'t':' '.join((c.get('text') or '').split()[:8])+' …','l':c.get('likes') or 0} for c in cs]
+    channel=[];handle=top['author']
+    if handle:
+        result=optional('/free/youtube/channel-videos',{'channel':'@'+handle.lstrip('@'),'limit':10})
+        channel=[norm(v,'channel','YouTube',angles) for v in result.get('videos',[]) if safe_url(v.get('url')) and metric(v,'views') is not None]
+    if not tt:notes.append('本次没有通过筛选的 TikTok 样本，不代表平台没有相关视频。')
+    if not rd:notes.append('本次没有通过筛选的 Reddit 帖子，不推断用户需求。')
+    prior={v['url']:v for k in ['yt','tt'] for v in previous.get(k,[])}
+    deltas=[(v['views']-prior[v['url']]['views'],v) for v in list(yt.values())+list(tt.values()) if v['url'] in prior and isinstance(prior[v['url']].get('views'),(float,int))]
+    findings=[{'h':f'{name}：{len(yt)} 条 YouTube、{len(tt)} 条 TikTok、{len(rd)} 条 Reddit。','p':f'原始结果：{raw_counts}。关键词规则筛选，可能误收；不是全网排行榜。'},
+      {'h':'本赛道 YouTube 样本最高累计播放','p':f'{top["title"]}：{top["views"]:,} 播放，发布 {top["date"] or "未知"}。来源：{top["url"]}'},
+      {'h':'选题是规则生成的创作建议。','p':'有对应题材样本，不等于建议标题或效果已经被验证；不同赛道和平台不混排。每日不采集字幕。'}]
     if deltas:
-        growth,v=max(deltas,key=lambda x:x[0])
-        findings.append({'h':'相同视频的累计播放变化','p':f'{v["title"]}：相较上次成功快照 {previous.get("generated","未知")} 变化 {growth:+,}；并非严格 24 小时增量。'})
+        delta,v=max(deltas,key=lambda d:d[0]);findings.append({'h':'相同视频的累计播放变化','p':f'{v["title"]}：较上次快照 {previous.get("generated","未知")} 变化 {delta:+,}，不是严格 24 小时增量。'})
+    if notes:findings.append({'h':'本次采集限制','p':' '.join(notes)})
     topics=[]
-    # No cross-platform view ranking: use YouTube evidence first; TikTok only as fallback.
-    for tag,terms,titles,demo in ANGLES:
+    for tag,terms,titles,demo in angles:
         samples=sorted([v for v in yt.values() if tag in v['groups']],key=lambda v:v['views'],reverse=True)
         if not samples:samples=sorted([v for v in tt.values() if tag in v['groups']],key=lambda v:v['views'],reverse=True)
         if not samples:continue
         for i,title in enumerate(titles):
             v=samples[min(i,len(samples)-1)]
-            topics.append({'title':title,'demo':demo,'evidence':f'主题匹配样本：{v["title"]}（{v["platform"]}，累计 {v["views"]:,} 播放，发布 {v["date"] or "未知"}）。这是题材参考，不直接验证该建议。','sources':[v['url']]})
-    if len(topics)<6:raise RuntimeError('Not enough supported topic categories')
-    insights={'track':'AI 办公提效｜每日更新','headline':NOW.strftime('%Y-%m-%d')+' · 办公提效选题观察',
-      'findings':findings,'trackNotes':{'yt':'按相关性搜索，不限发布时间；规则筛选，累计播放不是实时热度。','tt':'近 180 天、按点赞排序；规则筛选可能误收，来源内容与产品功能需人工复核。'},
-      'channel':{'name':'Kevin Stratvert','handle':'@KevinStratvert','splitSeconds':600,'splitLabels':['不足10分钟','10分钟及以上'],'note':'仅最近最多 10 条视频；10 分钟是展示分组，不代表最佳时长。每日未采集字幕，不生成开头分析。'},
-      'voice':{'redditNote':'仅公开帖子和计数，未读取帖子下评论；Reddit 数值为 score。视频评论仅展示简短节选，不自动推断群体需求。'},
-      'paid':{'note':f'{len(RUNS)} 次免费数据调用；未使用付费接口或付费模型。','skipped':[{'name':'国内平台','note':'本次没有采集小红书或抖音。'}]},
+            topics.append({'title':title,'demo':demo,'evidence':f'题材参考：{v["title"]}（{v["platform"]}，累计 {v["views"]:,} 播放，发布 {v["date"] or "未知"}）。不直接验证该建议。','sources':[v['url']]})
+    if not topics:raise RuntimeError('No evidence-supported suggestions')
+    track_runs=RUNS[start:]
+    insights={'track':name,'headline':NOW.strftime('%Y-%m-%d')+' · '+name,'findings':findings,
+      'trackNotes':{'yt':'2 组关键词、不限发布时间、相关性排序；只比较本平台累计播放。','tt':'每天轮换 1 组关键词，近 180 天按点赞排序；需人工复核相关性。'},
+      'channel':{'name':top['ch'],'handle':'@'+handle,'splitSeconds':600,'splitLabels':['不足10分钟','10分钟及以上'],'note':'自动选择本赛道最高播放 YouTube 样本的频道，展示最新最多 10 条；频道其他视频可能跨赛道。未采集字幕；10 分钟仅为展示分组。'},
+      'voice':{'redditNote':'仅筛选后的帖子，未采集 Reddit 评论；数值为 score。视频评论为简短节选，不能推断群体共识。'},
+      'paid':{'note':f'本赛道尝试 {len(track_runs)} 次免费数据调用。全站最多 32 次，不使用付费接口。','skipped':[{'name':'国内平台','note':'未采集小红书或抖音。'}]},
       'topics':[{'h':t['title'],'p':t['demo']+' '+t['evidence']+' 来源：'+t['sources'][0]} for t in topics]}
-    data={'generated':NOW.isoformat(timespec='seconds'),'insights':insights,'channel':{'name':'Kevin Stratvert','handle':'@KevinStratvert','videos':channel},'comments':comments,'yt':list(yt.values()),'tt':list(tt.values()),'rd':list(rd.values()),'x':[],'xhs':[],'runs':RUNS}
+    return {'id':config['id'],'name':name,'generated':NOW.isoformat(timespec='seconds'),'fresh':True,'notes':notes,'insights':insights,'channel':{'name':top['ch'],'handle':'@'+handle,'videos':channel},'comments':comments,'yt':list(yt.values()),'tt':list(tt.values()),'rd':list(rd.values()),'x':[],'xhs':[],'runs':track_runs,'topicDetails':topics}
+
+def build():
+    old_html=(ROOT/'index.html').read_text();match=re.search(r'window.DATA=(.*?);</script>',old_html,re.S)
+    if not match:raise RuntimeError('Template data marker missing')
+    old=json.loads(match.group(1));previous=old.get('tracks',{'office':old});tracks={};fresh=0
+    for config in TRACKS:
+        try:
+            tracks[config['id']]=collect_track(config,previous.get(config['id'],{}));fresh+=1
+            print(config['id']+' refreshed',flush=True)
+        except PolicyError:raise
+        except (RuntimeError,subprocess.TimeoutExpired):
+            if config['id'] not in previous:raise RuntimeError('Initial collection failed for '+config['id']+'; keep previous publication')
+            fallback=json.loads(json.dumps(previous[config['id']]))
+            fallback.update(id=config['id'],name=config['name'],fresh=False,notes=['本次更新未成功，显示上次成功快照。'])
+            tracks[config['id']]=fallback
+            print(config['id']+' retained previous snapshot',flush=True)
+    if not fresh:raise RuntimeError('No tracks refreshed; keep previous publication')
+    data={**tracks['office'],'tracks':tracks,'dailyRuns':RUNS,'updated':NOW.isoformat(timespec='seconds')}
     html=old_html[:match.start(1)]+json.dumps(data,ensure_ascii=False).replace('</','<\\/')+old_html[match.end(1):]
-    html=html.replace('Agent 通过 Monid 免费读 YouTube、TikTok、Reddit，其他平台按次付费。下面每个数字都来自真实调用，点左侧模块看细节。','GitHub 后台每日采集免费数据，按规则生成选题建议；不调用付费模型。更新失败时保留上次成功内容。')
-    html=html.replace('横向看整个赛道：YouTube 用免费搜索，TikTok 用免费搜索加字幕，拆前几句台词就是钩子。','免费搜索样本，按关键词规则筛选。每日未采集字幕；请通过来源验证内容相关性。')
-    report=['# 每日 AI 办公提效选题观察','',f'成功采集时间：{NOW.isoformat(timespec="seconds")}（北京时间）','',f'{len(RUNS)} 次数据调用；全部通过免费价格检查，未调用付费模型。','', '每日内容由规则筛选与编辑角度模板生成，不等于模型深度解读。','', '[首次人工分析](archive/2026-12-13.md)','']
-    for f in findings:report.extend(['## '+f['h'],'',f['p'],''])
-    for i,t in enumerate(topics,1):report.extend([f'## {i}. {t["title"]}','',t['demo'],'',t['evidence'],'',f'[来源]({t["sources"][0]})',''])
-    artifacts={'index.html':html,'REPORT.md':'\n'.join(report),'topics.json':json.dumps({'date':NOW.isoformat(),'mode':'rule-based','topics':topics,'calls':len(RUNS),'cost_usd':0},ensure_ascii=False,indent=2),'status.json':json.dumps({'last_success':NOW.isoformat(),'mode':'rule-based','counts':{'youtube':len(yt),'tiktok':len(tt),'reddit':len(rd)},'calls':len(RUNS),'cost_usd':0},ensure_ascii=False,indent=2)}
+    report=['# 每日 AI 多赛道选题观察','',f'本次执行：{NOW.isoformat(timespec="seconds")}（北京时间）',f'本次 {len(RUNS)} 次免费调用尝试，成功刷新 {fresh}/4 个赛道。','', '规则筛选与预设编辑角度生成建议，不是每日模型深度分析；累计播放不是当前热度。','']
+    for key,t in tracks.items():
+        report.extend(['# '+t['name'],'',f'数据时间：{t["generated"]}；'+('本次已更新' if t['fresh'] else '本次失败，保留旧快照'),''])
+        for f in t['insights']['findings']:report.extend(['## '+f['h'],'',f['p'],''])
+        for i,topic in enumerate(t['insights']['topics'],1):report.extend([f'## {i}. {topic["h"]}','',topic['p'],''])
+    status={'last_attempt':NOW.isoformat(),'mode':'rule-based','tracks':{key:{'name':t['name'],'last_success':t['generated'],'fresh':t['fresh'],'notes':t.get('notes',[]),'counts':{p:len(t[p]) for p in ['yt','tt','rd']},'topics':len(t['insights']['topics'])} for key,t in tracks.items()},'calls':len(RUNS),'cost_usd':0}
+    artifacts={'index.html':html,'REPORT.md':'\n'.join(report),'topics.json':json.dumps({'date':NOW.isoformat(),'mode':'rule-based','tracks':{key:{'name':t['name'],'generated':t['generated'],'fresh':t['fresh'],'topics':t['insights']['topics']} for key,t in tracks.items()},'calls':len(RUNS),'cost_usd':0},ensure_ascii=False,indent=2),'status.json':json.dumps(status,ensure_ascii=False,indent=2)}
     for name,content in artifacts.items():
         if re.search(r'monid_live_|API_KEY#|gh[pousr]_[A-Za-z0-9]{20,}',content):raise RuntimeError('Sensitive content detected')
     for name,content in artifacts.items():(ROOT/name).write_text(content)
-    print(f'Refresh successful: {len(RUNS)} free calls; {len(topics)} rule-based suggestions.')
+    print(f'Refresh successful: {len(RUNS)} free call attempts; {fresh}/4 tracks updated.')
 
 if __name__=='__main__':
     with tempfile.TemporaryDirectory(prefix='topics-') as tmp:
@@ -174,6 +191,5 @@ if __name__=='__main__':
             p=subprocess.run(['monid','keys','add','-k',secret,'-l','github-actions'],capture_output=True,text=True)
             if p.returncode:raise RuntimeError('Cannot configure Monid credential')
             del secret
-        elif os.environ.get('GITHUB_ACTIONS'):
-            raise RuntimeError('Missing MONID_API_KEY repository secret')
+        elif os.environ.get('GITHUB_ACTIONS'):raise RuntimeError('Missing MONID_API_KEY repository secret')
         build()
