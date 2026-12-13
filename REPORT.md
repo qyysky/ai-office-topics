@@ -1,168 +1,105 @@
-# AI 教程赛道：普通人办公提效
+# 每日 AI 办公提效选题观察
 
-采集日期：2026-12-13（北京时间）。数据来自 Monid 的 sft 免费接口。
+成功采集时间：2026-12-13T14:31:34+08:00（北京时间）
 
-**优先试拍：Excel 错误核验、乱表整理、PPT 入口与导出。** 这些选题同时有高播放案例和具体问题评论支持；“爆款”仅指样本中的高播放内容，不保证新视频表现。
+12 次数据调用；全部通过免费价格检查，未调用付费模型。
 
-## 样本与边界
+每日内容由规则筛选与编辑角度模板生成，不等于模型深度解读。
 
-- 27 次数据调用，全部完成、HTTP 200，费用 $0；付费调用 0 次。发现、接口说明及余额查询不计入数据调用数。
-- YouTube 搜索 30 条，保留 29 条；TikTok 30 条结果、28 条去重、保留 8 条；对标频道 39 条去重视频。
-- 5 个视频各返回 20 条评论，共 100 条；接口实际混有回复、作者置顶和推广，不能当作 100 位独立用户。
-- 4 条 YouTube 字幕、5 条 TikTok 字幕；Reddit 20 条帖子，保留 9 条，未采集 Reddit 评论。
-- YouTube 按相关性搜索、不限时间；TikTok 按点赞排序、近 180 天；Reddit 搜索过去一年。各平台样本不可直接横比。
-- 统计是采集时累计值。未计算曝光、点击率、完播率、自然流量或粉丝基数调整。国内平台表现尚未验证。
+[首次人工分析](archive/2026-12-13.md)
 
-## 四条发现
+## 本次保留 30 条 YouTube、14 条 TikTok、15 条 Reddit 样本。
 
-### 用具体交付物组织教程。
+原始返回 {'YouTube': 30, 'TikTok': 30, 'Reddit': 19}。按关键词规则去重筛选，可能存在误判；不是全网热榜。
 
-Excel 两条样本分别约 348.6 万、303.8 万播放；PPT 样本约 133.3 万。都是累计量，且这三条均发布于 2023 年，支持长期题材，不证明当下增速。
+## YouTube 样本最高累计播放
 
-### 入口、版本和报错值得单独成片。
+10X Your Excel Skills with ChatGPT 🚀：3,485,774 次，发布于 未知日期。来源：https://www.youtube.com/watch?v=JYtZ2zsdE_s
 
-PPT 视频中，找不到 Copilot 的评论 32 赞，询问添加入口的评论 21 赞；Excel 视频中，版本限制与宏替代的评论 47 赞。
+## 每日规则更新，不冒充模型深度分析。
 
-### 结果校验是可见的内容缺口。
+选题由预设编辑角度匹配当天样本生成；相关样本不证明标题或演示方案已被验证。字幕不在每日流程采集范围内。
 
-漏算一行的评论 724 赞，脱敏并复核的建议 310 赞。把错误重现和修复放进教程，比单纯展示生成结果更有依据。
+## 相同视频的累计播放变化
 
-### 办公观众可能更需要简洁、可重复的输出。
+Here are 5 things you can build this weekend with ChatGPT or any AI (Claude, Gemini, Grok, Kimi etc): A planner for your life that brings in the most useful dat：相较上次成功快照 2026-12-13 变化 +173；并非严格 24 小时增量。
 
-Reddit 一条批评 AI 职场套话的帖子得分 2005、评论 389；这是一个社区样本，不能外推为全平台比例。
+## 1. AI 写的 Excel 公式，为什么看着对却算错？
 
-## 对标频道怎么做
+演示输入表、操作步骤、行数及合计校验。
 
-[Kevin Stratvert](https://www.youtube.com/@KevinStratvert)；接口返回约 452 万订阅。39 条视频中，Excel 标题组 10 条的播放中位数约 34.7 万，PowerPoint/Gamma 组 8 条约 30.0 万。后者包含普通 PowerPoint 教程，组间发布时间和题材不同，不能据此判断 Excel 必然更好。
+主题匹配样本：10X Your Excel Skills with ChatGPT 🚀（YouTube，累计 3,485,774 播放，发布 未知）。这是题材参考，不直接验证该建议。
 
-**可借用的结构：具体办公任务 → 展示目标成果 → 从入口开始完整演示 → 检查结果 → 留下可复用步骤。** 前四条字幕支持“具体用途＋操作过程”；最后的核验环节来自评论需求，是本次建议新增的差异。
+[来源](https://www.youtube.com/watch?v=JYtZ2zsdE_s)
 
-开头样本：Excel 先承诺能力提升；Copilot 从陌生图标引出疑问；Gemini 预告业务任务；Skills 强调一次设定反复使用。不要复制“10X”“top 1%”等未独立验证的收益承诺。
+## 2. 同事发来一张乱表：用 AI 整理并核对
 
-## 10 个可拍选题
+演示输入表、操作步骤、行数及合计校验。
 
-### 1. AI 写的 Excel 公式，为什么看着对、算出来却错？（优先拍）
+主题匹配样本：Bring ChatGPT INSIDE Excel to Solve ANY Problem Lightning FAST（YouTube，累计 3,038,370 播放，发布 未知）。这是题材参考，不直接验证该建议。
 
-**开场：** 公式没报错，这张表却漏算了一行。
+[来源](https://www.youtube.com/watch?v=kQPUWryXwag)
 
-**拍什么：** 演示漏行、数字文本和筛选范围三个陷阱，再用手算小样本核验。
+## 3. 从一页材料到汇报 PPT，哪些地方还得改？
 
-**依据：** Excel 教程约 348.6 万播放；指出漏行的评论获 724 赞。
+展示入口、材料、大纲、编辑和导出，核实版本。
 
-**来源：** [样本 1](https://www.youtube.com/watch?v=JYtZ2zsdE_s)
+主题匹配样本：Microsoft Copilot AI Boost Productivity in Word, Excel & PowerPoint!（YouTube，累计 478,379 播放，发布 2025-04-18）。这是题材参考，不直接验证该建议。
 
-### 2. 同事发来一张乱表：用 AI 整理，再检查有没有改错（优先拍）
+[来源](https://www.youtube.com/watch?v=CWhkEbykVoE)
 
-**开场：** 先别急着问公式，把这张表整理到能交差。
+## 4. 你的 PPT 没有 AI 入口？先核对版本和权限
 
-**拍什么：** 用虚构表格演示拆列、日期统一、去重；前后比对行数与合计。
+展示入口、材料、大纲、编辑和导出，核实版本。
 
-**依据：** Excel 整合教程约 303.8 万播放；拆行痛点评论获 27 赞。
+主题匹配样本：PowerPoint Slides using ChatGPT & Gamma AI  |  ChatGPT দিয়ে প্রেজেন্টেশন | AOL（YouTube，累计 258,787 播放，发布 未知）。这是题材参考，不直接验证该建议。
 
-**来源：** [样本 1](https://www.youtube.com/watch?v=kQPUWryXwag)
+[来源](https://www.youtube.com/watch?v=CJ0M4PQOsOE)
 
-### 3. 为什么你的 PPT 没有 AI 按钮？从入口到导出完整走一遍（优先拍）
+## 5. AI 写的邮件太像套话？把结论放到第一句
 
-**开场：** 别人有的按钮，你这里没有，先检查这几项。
+同一材料对比修改前后，检查事实和语气。
 
-**拍什么：** 录制时核对账号、版本和权限；展示实际可用路径及可编辑导出。
+主题匹配样本：Microsoft Copilot AI Boost Productivity in Word, Excel & PowerPoint!（YouTube，累计 478,379 播放，发布 2025-04-18）。这是题材参考，不直接验证该建议。
 
-**依据：** PPT 样本约 133.3 万播放；找不到 Copilot 入口的评论获 32 赞。
+[来源](https://www.youtube.com/watch?v=CWhkEbykVoE)
 
-**来源：** [样本 1](https://www.youtube.com/watch?v=17XSQdhXh-U)
+## 6. 周报每周重写？做成可复用的输入模板
 
-### 4. AI 写邮件太像套话？把三段空话改成三句话（第二批）
+同一材料对比修改前后，检查事实和语气。
 
-**开场：** 同事只问表格改好没，AI 却回了一篇小作文。
+主题匹配样本：5 AI for Work Tips and Tricks（YouTube，累计 228,339 播放，发布 2024-05-30）。这是题材参考，不直接验证该建议。
 
-**拍什么：** 同一需求展示泛泛版本和具体版本，保留结论、行动、截止时间。
+[来源](https://www.youtube.com/watch?v=4uvX6dxD6QA)
 
-**依据：** Reddit 职场帖子得分 2005、389 条评论，抱怨 AI 邮件冗长；不代表全体用户。
+## 7. 别只收藏 AI 工具：完整跑通一个办公任务
 
-**来源：** [样本 1](https://www.reddit.com/r/corporate/comments/1xwnzgp/chatgpt_is_ruining_the_workplace/)
+记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。
 
-### 5. 从一页材料到汇报 PPT：生成之后还要改什么？（第二批）
+主题匹配样本：10X Your Excel Skills with ChatGPT 🚀（YouTube，累计 3,485,774 播放，发布 未知）。这是题材参考，不直接验证该建议。
 
-**开场：** AI 做完了十页，但老板只想知道一个结论。
+[来源](https://www.youtube.com/watch?v=JYtZ2zsdE_s)
 
-**拍什么：** 用虚构材料做大纲、页面、事实校对与导出，保留可编辑文本。
+## 8. 同一个任务再做一遍，AI 流程还能稳定复用吗？
 
-**依据：** Canva 教程约 190.6 万播放、42 秒；YouTube 评论有人追问能否真正生成 PPT。
+记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。
 
-**来源：** [样本 1](https://www.tiktok.com/@imagnificat/video/7692589769229946132)、[样本 2](https://www.youtube.com/watch?v=Q07rFZtc2Ao)
+主题匹配样本：How to Increase your Excel Skills with ChatGPT (10x Productivity 😉)（YouTube，累计 647,447 播放，发布 未知）。这是题材参考，不直接验证该建议。
 
-### 6. 会后别只交纪要：把记录变成负责人和截止日期（第二批）
+[来源](https://www.youtube.com/watch?v=2gGlcEqLqLk)
 
-**开场：** 这份纪要写得很完整，但没有人知道下一步做什么。
+## 9. 会后别只交纪要：整理成负责人和截止日期
 
-**拍什么：** 从模拟会议文本提取决定、任务、责任人、时间；缺失信息明确待确认。
+用模拟会议材料核查决定、任务与缺失信息。
 
-**依据：** 工具任务导航约 123.2 万播放，涉及会议记录；工作流讨论有 26 条评论，但仅 9 分。
+主题匹配样本：Microsoft Copilot AI Boost Productivity in Word, Excel & PowerPoint!（YouTube，累计 478,379 播放，发布 2025-04-18）。这是题材参考，不直接验证该建议。
 
-**来源：** [样本 1](https://www.tiktok.com/@maverickgpt/video/7700444273329671455)、[样本 2](https://www.reddit.com/r/ChatGPTPro/comments/1yivqyu/whats_one_chatgpt_workflow_that_genuinely_saves/)
+[来源](https://www.youtube.com/watch?v=CWhkEbykVoE)
 
-### 7. 周报每周重写？把固定格式做成可复用的 AI 流程（第二批）
+## 10. AI 总结漏了关键决定？用原文逐项核对
 
-**开场：** 换一周的数据，这份周报还能按同一套规则生成。
+用模拟会议材料核查决定、任务与缺失信息。
 
-**拍什么：** 用匿名任务清单设定格式与示例，第二组输入验证稳定性。
+主题匹配样本：PowerPoint Slides using ChatGPT & Gamma AI  |  ChatGPT দিয়ে প্রেজেন্টেশন | AOL（YouTube，累计 258,787 播放，发布 未知）。这是题材参考，不直接验证该建议。
 
-**依据：** Kevin 的 Skills 教程约 8.8 万播放；评论有人询问同一提示如何稳定输出（2 赞，小信号）。
-
-**来源：** [样本 1](https://www.youtube.com/watch?v=mKqDoEfcEC4)、[样本 2](https://www.youtube.com/watch?v=Q07rFZtc2Ao)
-
-### 8. 公司数据能不能交给 AI？先演示脱敏和核对（第三批）
-
-**开场：** 这张客户表，我先删掉这些信息再做演示。
-
-**拍什么：** 使用虚构数据示范占位符、字段最小化和还原；真实使用遵守公司规定。
-
-**依据：** 办公提示教程中，脱敏和复核建议获 310 赞；另一视频的隐私担忧获 63 赞。
-
-**来源：** [样本 1](https://www.youtube.com/watch?v=Q07rFZtc2Ao)、[样本 2](https://www.youtube.com/watch?v=7zPQV1BSH_k)
-
-### 9. 有了 AI 还要学 Excel 吗？这三项检查仍得会（第三批）
-
-**开场：** AI 会写公式，不等于它知道你的业务口径。
-
-**拍什么：** 围绕范围、口径、异常值展示人工验收如何发现问题。
-
-**依据：** Reddit 的 Excel 技能焦虑帖子得分 971、343 条评论；另一个相近帖子得分 1768。
-
-**来源：** [样本 1](https://www.reddit.com/r/excel/comments/1x21l6p/what_do_you_do_as_the_excel_guy_with_ai_now/)、[样本 2](https://www.reddit.com/r/excel/comments/1xu1cv7/does_anyone_else_miss_preai_excel/)
-
-### 10. 别收藏一堆 AI 工具：拿同一份办公任务实测（第三批）
-
-**开场：** 今天只看谁能把这份文件交出来。
-
-**拍什么：** 同一虚构材料做邮件、表格和汇报；记录操作步数、失败点与实际成本。
-
-**依据：** 按任务推荐工具的短视频约 123.2 万播放；评论也提到工作流分散造成负担（8 赞）。
-
-**来源：** [样本 1](https://www.tiktok.com/@maverickgpt/video/7700444273329671455)、[样本 2](https://www.youtube.com/watch?v=7zPQV1BSH_k)
-
-## 第一条的拍法
-
-标题：AI 写的 Excel 公式，为什么看着对、算出来却错？
-
-建议 60–90 秒，属于创作方案，未做效果测试：
-
-1. 前 5 秒：展示“公式没有报错，但少算了一行”的对照。
-2. 展示数据到 B11，提示却写到 B10。
-3. 修正范围，再让 AI 解释公式；用手工合计复核。
-4. 收尾给出三项检查：范围、数据类型、业务口径。
-
-用虚构数据拍摄；视频承诺必须对应实际演示结果。不同产品的入口、价格和可用版本在录制前另行核实。
-
-## 调用与交付
-
-- `/free/reddit/search`：2 次。
-- `/free/tiktok/search`：3 次。
-- `/free/tiktok/transcript`：5 次。
-- `/free/youtube/channel`：1 次。
-- `/free/youtube/channel-videos`：1 次。
-- `/free/youtube/comments`：5 次。
-- `/free/youtube/search`：6 次。
-- `/free/youtube/transcript`：4 次。
-
-未遇到接口错误；未调用任何付费平台。未将 WhatsApp 接入教程作为现行功能建议；带赞助样本保留披露。原始响应保存在工作目录，交付工作台只含筛选后的公开样本、中文转述及去除账号字段的账单。
+[来源](https://www.youtube.com/watch?v=CJ0M4PQOsOE)
