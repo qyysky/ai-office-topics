@@ -1,0 +1,33 @@
+name: Deploy app updates
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'pwa.js', 'sw.js', 'manifest.webmanifest', 'icons/**', '.github/workflows/deploy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-topics-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare app
+        run: |
+          mkdir _site
+          cp index.html REPORT.md topics.json status.json LICENSE .nojekyll manifest.webmanifest sw.js pwa.js _site/
+          cp -r icons archive _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

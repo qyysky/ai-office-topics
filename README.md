@@ -29,3 +29,11 @@ GitHub Actions 每天 UTC 01:00（北京时间 09:00）运行，也可在 Action
 ## 来源
 
 工作台模板来自 [viral-topic-distill](https://github.com/lonely-dance-lab/viral-topic-distill)，保留其 MIT 许可。公开内容来源链接列于工作台和报告。
+
+## 手机网页应用
+
+手机浏览器直接打开网站即可使用。iPhone 用 Safari → 分享 → 添加到主屏幕，并保持“作为网页 App 打开”开启（如有）；Android 用 Chrome 菜单 → 添加到主屏幕 → 安装。
+
+网站提供 PWA manifest、主屏幕图标、独立窗口与离线缓存。首次联网成功加载后可以离线查看已保存数据，外部来源链接仍需联网。刷新按钮加载最新成功发布的快照，不触发后台采集。
+
+`Deploy app updates` 发布界面变更，不调用 Monid；`Daily topic refresh` 每日更新数据并保留 PWA 文件。

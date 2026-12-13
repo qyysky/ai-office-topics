@@ -46,7 +46,8 @@ jobs:
         run: |
           mkdir _site
           cp index.html REPORT.md topics.json status.json LICENSE .nojekyll _site/
-          cp -r archive _site/
+          cp -r archive icons _site/
+          cp manifest.webmanifest sw.js pwa.js _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
