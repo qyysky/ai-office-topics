@@ -67,7 +67,7 @@ def run(endpoint, body):
     return output
 
 def groups(v):
-    txt = (v.get('title', '') + ' ' + v.get('text', '')).lower()
+    txt = (' ' + (v.get('title') or '') + ' ' + (v.get('text') or '') + ' ').lower()
     ai = any(t in txt for t in [' ai ', 'chatgpt', 'claude', 'copilot', 'gemini', 'notebooklm', 'inteligencia artificial', ' ia '])
     return [g[0] for g in ANGLES if ai and any(t in txt for t in g[1])]
 
