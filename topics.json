@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "topics": [
+    {
+      "priority": "优先拍",
+      "title": "AI 写的 Excel 公式，为什么看着对、算出来却错？",
+      "opening": "公式没报错，这张表却漏算了一行。",
+      "demo": "演示漏行、数字文本和筛选范围三个陷阱，再用手算小样本核验。",
+      "evidence": "Excel 教程约 348.6 万播放；指出漏行的评论获 724 赞。",
+      "sources": [
+        "https://www.youtube.com/watch?v=JYtZ2zsdE_s"
+      ]
+    },
+    {
+      "priority": "优先拍",
+      "title": "同事发来一张乱表：用 AI 整理，再检查有没有改错",
+      "opening": "先别急着问公式，把这张表整理到能交差。",
+      "demo": "用虚构表格演示拆列、日期统一、去重；前后比对行数与合计。",
+      "evidence": "Excel 整合教程约 303.8 万播放；拆行痛点评论获 27 赞。",
+      "sources": [
+        "https://www.youtube.com/watch?v=kQPUWryXwag"
+      ]
+    },
+    {
+      "priority": "优先拍",
+      "title": "为什么你的 PPT 没有 AI 按钮？从入口到导出完整走一遍",
+      "opening": "别人有的按钮，你这里没有，先检查这几项。",
+      "demo": "录制时核对账号、版本和权限；展示实际可用路径及可编辑导出。",
+      "evidence": "PPT 样本约 133.3 万播放；找不到 Copilot 入口的评论获 32 赞。",
+      "sources": [
+        "https://www.youtube.com/watch?v=17XSQdhXh-U"
+      ]
+    },
+    {
+      "priority": "第二批",
+      "title": "AI 写邮件太像套话？把三段空话改成三句话",
+      "opening": "同事只问表格改好没，AI 却回了一篇小作文。",
+      "demo": "同一需求展示泛泛版本和具体版本，保留结论、行动、截止时间。",
+      "evidence": "Reddit 职场帖子得分 2005、389 条评论，抱怨 AI 邮件冗长；不代表全体用户。",
+      "sources": [
+        "https://www.reddit.com/r/corporate/comments/1xwnzgp/chatgpt_is_ruining_the_workplace/"
+      ]
+    },
+    {
+      "priority": "第二批",
+      "title": "从一页材料到汇报 PPT：生成之后还要改什么？",
+      "opening": "AI 做完了十页，但老板只想知道一个结论。",
+      "demo": "用虚构材料做大纲、页面、事实校对与导出，保留可编辑文本。",
+      "evidence": "Canva 教程约 190.6 万播放、42 秒；YouTube 评论有人追问能否真正生成 PPT。",
+      "sources": [
+        "https://www.tiktok.com/@imagnificat/video/7692589769229946132",
+        "https://www.youtube.com/watch?v=Q07rFZtc2Ao"
+      ]
+    },
+    {
+      "priority": "第二批",
+      "title": "会后别只交纪要：把记录变成负责人和截止日期",
+      "opening": "这份纪要写得很完整，但没有人知道下一步做什么。",
+      "demo": "从模拟会议文本提取决定、任务、责任人、时间；缺失信息明确待确认。",
+      "evidence": "工具任务导航约 123.2 万播放，涉及会议记录；工作流讨论有 26 条评论，但仅 9 分。",
+      "sources": [
+        "https://www.tiktok.com/@maverickgpt/video/7700444273329671455",
+        "https://www.reddit.com/r/ChatGPTPro/comments/1yivqyu/whats_one_chatgpt_workflow_that_genuinely_saves/"
+      ]
+    },
+    {
+      "priority": "第二批",
+      "title": "周报每周重写？把固定格式做成可复用的 AI 流程",
+      "opening": "换一周的数据，这份周报还能按同一套规则生成。",
+      "demo": "用匿名任务清单设定格式与示例，第二组输入验证稳定性。",
+      "evidence": "Kevin 的 Skills 教程约 8.8 万播放；评论有人询问同一提示如何稳定输出（2 赞，小信号）。",
+      "sources": [
+        "https://www.youtube.com/watch?v=mKqDoEfcEC4",
+        "https://www.youtube.com/watch?v=Q07rFZtc2Ao"
+      ]
+    },
+    {
+      "priority": "第三批",
+      "title": "公司数据能不能交给 AI？先演示脱敏和核对",
+      "opening": "这张客户表，我先删掉这些信息再做演示。",
+      "demo": "使用虚构数据示范占位符、字段最小化和还原；真实使用遵守公司规定。",
+      "evidence": "办公提示教程中，脱敏和复核建议获 310 赞；另一视频的隐私担忧获 63 赞。",
+      "sources": [
+        "https://www.youtube.com/watch?v=Q07rFZtc2Ao",
+        "https://www.youtube.com/watch?v=7zPQV1BSH_k"
+      ]
+    },
+    {
+      "priority": "第三批",
+      "title": "有了 AI 还要学 Excel 吗？这三项检查仍得会",
+      "opening": "AI 会写公式，不等于它知道你的业务口径。",
+      "demo": "围绕范围、口径、异常值展示人工验收如何发现问题。",
+      "evidence": "Reddit 的 Excel 技能焦虑帖子得分 971、343 条评论；另一个相近帖子得分 1768。",
+      "sources": [
+        "https://www.reddit.com/r/excel/comments/1x21l6p/what_do_you_do_as_the_excel_guy_with_ai_now/",
+        "https://www.reddit.com/r/excel/comments/1xu1cv7/does_anyone_else_miss_preai_excel/"
+      ]
+    },
+    {
+      "priority": "第三批",
+      "title": "别收藏一堆 AI 工具：拿同一份办公任务实测",
+      "opening": "今天只看谁能把这份文件交出来。",
+      "demo": "同一虚构材料做邮件、表格和汇报；记录操作步数、失败点与实际成本。",
+      "evidence": "按任务推荐工具的短视频约 123.2 万播放；评论也提到工作流分散造成负担（8 赞）。",
+      "sources": [
+        "https://www.tiktok.com/@maverickgpt/video/7700444273329671455",
+        "https://www.youtube.com/watch?v=7zPQV1BSH_k"
+      ]
+    }
+  ],
+  "calls": 27,
+  "cost_usd": 0
+}
