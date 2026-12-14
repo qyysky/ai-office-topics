@@ -1,10 +1,10 @@
 {
-  "last_attempt": "2026-12-13T15:21:13.968276+08:00",
+  "last_attempt": "2026-12-14T23:05:50.049671+08:00",
   "mode": "rule-based",
   "tracks": {
     "office": {
       "name": "AI 办公提效",
-      "last_success": "2026-12-13T15:21:13+08:00",
+      "last_success": "2026-12-14T23:05:50+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
@@ -16,44 +16,37 @@
     },
     "video": {
       "name": "AI 视频与自媒体",
-      "last_success": "2026-12-13T15:21:13+08:00",
+      "last_success": "2026-12-14T23:05:50+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
         "yt": 19,
-        "tt": 7,
-        "rd": 5
+        "tt": 8,
+        "rd": 6
       },
-      "topics": 6
+      "topics": 8
     },
     "design": {
       "name": "AI 绘画与设计",
-      "last_success": "2026-12-13T15:21:13+08:00",
+      "last_success": "2026-12-14T23:05:50+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
-        "yt": 17,
-        "tt": 5,
-        "rd": 8
+        "yt": 15,
+        "tt": 10,
+        "rd": 6
       },
       "topics": 10
     },
     "coding": {
       "name": "AI 编程与自动化",
-      "last_success": "2026-12-13T15:21:13+08:00",
+      "last_success": "2026-12-14T23:05:50+08:00",
       "fresh": true,
-      "notes": [
-        "/free/tiktok/search 未完成，本次对应数据缺失。",
-        "/free/reddit/search 未完成，本次对应数据缺失。",
-        "/free/youtube/comments 未完成，本次对应数据缺失。",
-        "/free/youtube/channel-videos 未完成，本次对应数据缺失。",
-        "本次没有通过筛选的 TikTok 样本，不代表平台没有相关视频。",
-        "本次没有通过筛选的 Reddit 帖子，不推断用户需求。"
-      ],
+      "notes": [],
       "counts": {
         "yt": 20,
-        "tt": 0,
-        "rd": 0
+        "tt": 9,
+        "rd": 7
       },
       "topics": 10
     }
