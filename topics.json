@@ -1,184 +1,192 @@
 {
-  "date": "2026-12-16T20:00:08.683820+08:00",
+  "date": "2026-12-17T14:48:07.862439+08:00",
   "mode": "rule-based",
   "tracks": {
     "office": {
       "name": "AI 办公提效",
-      "generated": "2026-12-16T20:00:08+08:00",
+      "generated": "2026-12-17T14:48:07+08:00",
       "fresh": true,
       "topics": [
         {
           "h": "AI 写的 Excel 公式，为什么看着对却算错？",
-          "p": "演示输入表、操作步骤、行数及合计校验。 题材参考：10X Your Excel Skills with ChatGPT 🚀（YouTube，累计 3,485,982 播放，发布 2023-01-12）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=JYtZ2zsdE_s"
+          "p": "演示输入表、操作步骤、行数及合计校验。 题材参考：10X Your Excel Skills with ChatGPT 🚀（YouTube，累计 3,486,045 播放，发布 2023-01-12）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=JYtZ2zsdE_s"
         },
         {
           "h": "同事发来一张乱表：用 AI 整理并核对",
-          "p": "演示输入表、操作步骤、行数及合计校验。 题材参考：Bring ChatGPT INSIDE Excel to Solve ANY Problem Lightning FAST（YouTube，累计 3,038,480 播放，发布 2023-02-06）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=kQPUWryXwag"
+          "p": "演示输入表、操作步骤、行数及合计校验。 题材参考：Bring ChatGPT INSIDE Excel to Solve ANY Problem Lightning FAST（YouTube，累计 3,038,506 播放，发布 2023-02-06）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=kQPUWryXwag"
         },
         {
           "h": "从一页材料到汇报 PPT，哪些地方还得改？",
-          "p": "展示入口、材料、大纲、编辑和导出，核实版本。 题材参考：AI Presentation Maker #ai #presentation #productivity（YouTube，累计 1,563,254 播放，发布 2024-07-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=FeOLjyZHQp4"
+          "p": "展示入口、材料、大纲、编辑和导出，核实版本。 题材参考：AI Presentation Maker #ai #presentation #productivity（YouTube，累计 1,563,545 播放，发布 2024-07-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=FeOLjyZHQp4"
         },
         {
           "h": "你的 PPT 没有 AI 入口？先核对版本和权限",
-          "p": "展示入口、材料、大纲、编辑和导出，核实版本。 题材参考：10X Your PowerPoint Skills with AI 🚀（YouTube，累计 1,334,562 播放，发布 2023-02-02）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=aK8ix1PXd5k"
+          "p": "展示入口、材料、大纲、编辑和导出，核实版本。 题材参考：10X Your PowerPoint Skills with AI 🚀（YouTube，累计 1,334,645 播放，发布 2023-02-02）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=aK8ix1PXd5k"
         },
         {
           "h": "AI 写的邮件太像套话？把结论放到第一句",
-          "p": "同一材料对比修改前后，检查事实和语气。 题材参考：How to Create Excel Reports with ChatGPT  (Full AI Tutorial)（YouTube，累计 3,292 播放，发布 2026-05-14）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=QM07W6MzuKE"
+          "p": "同一材料对比修改前后，检查事实和语气。 题材参考：Microsoft Copilot AI Boost Productivity in Word, Excel & PowerPoint!（YouTube，累计 479,732 播放，发布 2025-04-18）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=CWhkEbykVoE"
         },
         {
           "h": "周报每周重写？做成可复用的输入模板",
-          "p": "同一材料对比修改前后，检查事实和语气。 题材参考：How to Analyze Excel Data With ChatGPT in 2026（YouTube，累计 333 播放，发布 2026-09-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=Q5gTT6WKFT8"
+          "p": "同一材料对比修改前后，检查事实和语气。 题材参考：Microsoft Copilot AI Boost Productivity in Word, Excel & PowerPoint!（YouTube，累计 479,732 播放，发布 2025-04-18）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=CWhkEbykVoE"
         },
         {
           "h": "别只收藏 AI 工具：完整跑通一个办公任务",
-          "p": "记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。 题材参考：10X Your Excel Skills with ChatGPT 🚀（YouTube，累计 3,485,982 播放，发布 2023-01-12）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=JYtZ2zsdE_s"
+          "p": "记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。 题材参考：10X Your Excel Skills with ChatGPT 🚀（YouTube，累计 3,486,045 播放，发布 2023-01-12）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=JYtZ2zsdE_s"
         },
         {
           "h": "同一个任务再做一遍，AI 流程还能稳定复用吗？",
-          "p": "记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。 题材参考：AI Presentation Maker #ai #presentation #productivity（YouTube，累计 1,563,254 播放，发布 2024-07-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=FeOLjyZHQp4"
+          "p": "记录操作步骤、失败点和实际输出，不承诺未测过的效率倍数。 题材参考：AI Presentation Maker #ai #presentation #productivity（YouTube，累计 1,563,545 播放，发布 2024-07-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=FeOLjyZHQp4"
         },
         {
           "h": "会后别只交纪要：整理成负责人和截止日期",
-          "p": "用模拟会议材料核查决定、任务与缺失信息。 题材参考：Click the link in my bio to join my AI Community and build all 5 of these valuable AI projects and much more! 5 Things to build in Claude in one weekend. These （TikTok，累计 1,338,810 播放，发布 2026-08-21）。不直接验证该建议。 来源：https://www.tiktok.com/@taki.gpt/video/7676294305526369553"
+          "p": "用模拟会议材料核查决定、任务与缺失信息。 题材参考：Hit follow and share your most UNHINGED tip! Stop asking AI for answers. Use these 10 ChatGPT commands to study, recall, and explain any topic in a clearer way.（TikTok，累计 664,023 播放，发布 2026-10-09）。不直接验证该建议。 来源：https://www.tiktok.com/@sabrina_ramonov/video/7694694514350361869"
         },
         {
           "h": "AI 总结漏了关键决定？用原文逐项核对",
-          "p": "用模拟会议材料核查决定、任务与缺失信息。 题材参考：4 AI Agents To Automate 99% Of Your Life. Automate everyday workflows using AI agents without needing coding skills. The first pillar, Coordination, focuses on （TikTok，累计 916,044 播放，发布 2026-08-04）。不直接验证该建议。 来源：https://www.tiktok.com/@isecreams/video/7670286157430787350"
+          "p": "用模拟会议材料核查决定、任务与缺失信息。 题材参考：Hit follow and share your most UNHINGED tip! Stop asking AI for answers. Use these 10 ChatGPT commands to study, recall, and explain any topic in a clearer way.（TikTok，累计 664,023 播放，发布 2026-10-09）。不直接验证该建议。 来源：https://www.tiktok.com/@sabrina_ramonov/video/7694694514350361869"
         }
       ]
     },
     "video": {
       "name": "AI 视频与自媒体",
-      "generated": "2026-12-16T20:00:08+08:00",
+      "generated": "2026-12-17T14:48:07+08:00",
       "fresh": true,
       "topics": [
         {
           "h": "一张图变成短片：完整展示 AI 视频生成过程",
-          "p": "记录素材、提示、生成次数和最终镜头；不承诺一次成功。 题材参考：Create Long AI Videos for FREE | Step-by-Step AI Video Tutorial 🚀（YouTube，累计 531,219 播放，发布 2026-08-16）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=RcQdXBmHZsU"
+          "p": "记录素材、提示、生成次数和最终镜头；不承诺一次成功。 题材参考：Create Long AI Videos for FREE | Step-by-Step AI Video Tutorial 🚀（YouTube，累计 533,313 播放，发布 2026-08-16）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=RcQdXBmHZsU"
         },
         {
           "h": "同一个镜头换三种提示，AI 视频差别在哪里？",
-          "p": "记录素材、提示、生成次数和最终镜头；不承诺一次成功。 题材参考：How to Edit like a Pro with Claude | Claude Video Editing | AI by Moiz（YouTube，累计 499,738 播放，发布 2026-11-02）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EVaEcG7tMfg"
+          "p": "记录素材、提示、生成次数和最终镜头；不承诺一次成功。 题材参考：How to Edit like a Pro with Claude | Claude Video Editing | AI by Moiz（YouTube，累计 507,246 播放，发布 2026-11-02）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EVaEcG7tMfg"
         },
         {
           "h": "AI 自动剪辑能直接交稿吗？逐项检查成片",
-          "p": "对比剪辑前后，检查叙事、节奏、错切和字幕。 题材参考：How to Edit like a Pro with Claude | Claude Video Editing | AI by Moiz（YouTube，累计 499,738 播放，发布 2026-11-02）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EVaEcG7tMfg"
+          "p": "对比剪辑前后，检查叙事、节奏、错切和字幕。 题材参考：How to Edit like a Pro with Claude | Claude Video Editing | AI by Moiz（YouTube，累计 507,246 播放，发布 2026-11-02）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EVaEcG7tMfg"
         },
         {
           "h": "把长视频剪成短视频，哪些步骤能交给 AI？",
-          "p": "对比剪辑前后，检查叙事、节奏、错切和字幕。 题材参考：AI Video Editing 1 Hour Course (+ how to make money with it)（YouTube，累计 195,532 播放，发布 2026-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=5C_l4yBFeq8"
+          "p": "对比剪辑前后，检查叙事、节奏、错切和字幕。 题材参考：AI Video Editing 1 Hour Course (+ how to make money with it)（YouTube，累计 200,523 播放，发布 2026-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=5C_l4yBFeq8"
         },
         {
           "h": "数字人口播怎么减少违和感？同稿实测",
-          "p": "使用授权形象和原创台词，对比口型、停顿和声音。 题材参考：Claude Just Made Content Creation Dangerously Easy（YouTube，累计 104,385 播放，发布 2026-11-28）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=PWAWVL4h5ac"
+          "p": "使用授权形象和原创台词，对比口型、停顿和声音。 题材参考：Free AI Video Editing With Google Anti-Gravity: Full Tutorial（YouTube，累计 68,634 播放，发布 2026-12-14）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=w2prXlnrCA8"
         },
         {
           "h": "同一句台词换三种表达，数字人效果差多少？",
-          "p": "使用授权形象和原创台词，对比口型、停顿和声音。 题材参考：Free AI Video Editing With Google Anti-Gravity: Full Tutorial（YouTube，累计 52,228 播放，发布 2026-12-14）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=w2prXlnrCA8"
+          "p": "使用授权形象和原创台词，对比口型、停顿和声音。 题材参考：Free AI Video Editing With Google Anti-Gravity: Full Tutorial（YouTube，累计 68,634 播放，发布 2026-12-14）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=w2prXlnrCA8"
         },
         {
           "h": "先做分镜再生成：一条 AI 短片如何衔接镜头",
-          "p": "展示原创分镜、参考素材和连续镜头；记录失败例子。 题材参考：Full AI Filmmaking Course: How to Make AI Video in 2026 (Become a PRO!)（YouTube，累计 95,853 播放，发布 2026-09-20）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=fQuJdcdLpEY"
+          "p": "展示原创分镜、参考素材和连续镜头；记录失败例子。 题材参考：Full AI Filmmaking Course: How to Make AI Video in 2026 (Become a PRO!)（YouTube，累计 96,691 播放，发布 2026-09-20）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=fQuJdcdLpEY"
         },
         {
           "h": "AI 短片人物总变脸？把一致性问题拆开测试",
-          "p": "展示原创分镜、参考素材和连续镜头；记录失败例子。 题材参考：Full AI Filmmaking Course: How to Make AI Video in 2026 (Become a PRO!)（YouTube，累计 95,853 播放，发布 2026-09-20）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=fQuJdcdLpEY"
+          "p": "展示原创分镜、参考素材和连续镜头；记录失败例子。 题材参考：Full AI Filmmaking Course: How to Make AI Video in 2026 (Become a PRO!)（YouTube，累计 96,691 播放，发布 2026-09-20）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=fQuJdcdLpEY"
         },
         {
           "h": "AI 自媒体流程实测：从选题到可发布成片",
-          "p": "用一个原创主题跑完整流程，记录时间、成本与人工修改。 题材参考：Claude Just Made Content Creation Dangerously Easy（YouTube，累计 104,385 播放，发布 2026-11-28）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=PWAWVL4h5ac"
+          "p": "用一个原创主题跑完整流程，记录时间、成本与人工修改。 题材参考：How to Start Making AI Videos in 2027 (3 Easy Methods)（YouTube，累计 74,940 播放，发布 2026-11-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=IJJA6jW3Xck"
         },
         {
           "h": "别只看演示：做完一条 AI 视频到底要几步？",
-          "p": "用一个原创主题跑完整流程，记录时间、成本与人工修改。 题材参考：I Fully Automated Video Editing With AI (here’s how)（YouTube，累计 64,766 播放，发布 2026-06-04）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=RwynWBXuRaA"
+          "p": "用一个原创主题跑完整流程，记录时间、成本与人工修改。 题材参考：I Fully Automated Video Editing With AI (here’s how)（YouTube，累计 65,024 播放，发布 2026-06-04）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=RwynWBXuRaA"
         }
       ]
     },
     "design": {
       "name": "AI 绘画与设计",
-      "generated": "2026-12-16T20:00:08+08:00",
+      "generated": "2026-12-17T14:48:07+08:00",
       "fresh": true,
       "topics": [
         {
           "h": "同一份需求换三种提示，AI 配图差在哪里？",
-          "p": "对比构图、细节、修改过程和实际用途。 题材参考：How To Generate INSANE AI Art For Beginners (Midjourney)（YouTube，累计 2,289,759 播放，发布 2022-12-25）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=zf4z8A-OWBY"
+          "p": "对比构图、细节、修改过程和实际用途。 题材参考：How To Generate INSANE AI Art For Beginners (Midjourney)（YouTube，累计 2,289,807 播放，发布 2022-12-25）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=zf4z8A-OWBY"
         },
         {
           "h": "AI 生图之后怎么改：从草图到可用配图",
-          "p": "对比构图、细节、修改过程和实际用途。 题材参考：🔥 Free AI Graphic Design Generator | Microsoft Designer + AI Image Generator（YouTube，累计 190,998 播放，发布 2023-04-11）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=kFy2Ke9A1ho"
+          "p": "对比构图、细节、修改过程和实际用途。 题材参考：How to Make & Edit Images with ChatGPT for Beginners（YouTube，累计 499,297 播放，发布 2025-03-26）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=JKQCWSVqNYc"
         },
         {
           "h": "AI 海报看着漂亮，文字和排版真的能用吗？",
-          "p": "验证标题可读性、信息层级、尺寸与可编辑性。 题材参考：🔥 Free AI Graphic Design Generator | Microsoft Designer + AI Image Generator（YouTube，累计 190,998 播放，发布 2023-04-11）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=kFy2Ke9A1ho"
+          "p": "验证标题可读性、信息层级、尺寸与可编辑性。 题材参考：🔥 Free AI Graphic Design Generator | Microsoft Designer + AI Image Generator（YouTube，累计 191,005 播放，发布 2023-04-11）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=kFy2Ke9A1ho"
         },
         {
           "h": "从一句需求到宣传海报：哪些部分需要重做？",
-          "p": "验证标题可读性、信息层级、尺寸与可编辑性。 题材参考：Create Social Media Post Designs Using ChatGPT | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 146,514 播放，发布 2025-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=gpCx3K3kI4k"
+          "p": "验证标题可读性、信息层级、尺寸与可编辑性。 题材参考：Create Social Media Post Designs Using ChatGPT | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 146,682 播放，发布 2025-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=gpCx3K3kI4k"
         },
         {
           "h": "一张产品图做三套场景：AI 商品图实测",
-          "p": "使用自有或授权产品图，检查标识、比例和产品结构。 题材参考：Create Social Media Post Designs Using ChatGPT | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 146,514 播放，发布 2025-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=gpCx3K3kI4k"
+          "p": "使用自有或授权产品图，检查标识、比例和产品结构。 题材参考：Create Social Media Post Designs Using ChatGPT | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 146,682 播放，发布 2025-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=gpCx3K3kI4k"
         },
         {
           "h": "AI 商品图最容易改错什么？先检查这些细节",
-          "p": "使用自有或授权产品图，检查标识、比例和产品结构。 题材参考：AI Product Photography + UGC Ads Without a Photoshoot (PixVerse Canvas)（YouTube，累计 91,406 播放，发布 2026-11-17）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=F6pR5FCOA94"
+          "p": "使用自有或授权产品图，检查标识、比例和产品结构。 题材参考：AI Product Photography + UGC Ads Without a Photoshoot (PixVerse Canvas)（YouTube，累计 91,415 播放，发布 2026-11-17）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=F6pR5FCOA94"
+        },
+        {
+          "h": "同一个角色生成多张图，怎样检查一致性？",
+          "p": "对比五官、服装、比例与场景变化，标出不一致处。 题材参考：ChatGPT can turn one product photo into an entire ad campaign 🤯 Try commands like /3dbillboard, /metaads, /producthero and /lifestyleshot to create product phot（TikTok，累计 1,082,785 播放，发布 2026-09-23）。不直接验证该建议。 来源：https://www.tiktok.com/@theaiimpact/video/7688868715059875079"
+        },
+        {
+          "h": "参考图到底控制了什么？用同一角色做对照",
+          "p": "对比五官、服装、比例与场景变化，标出不一致处。 题材参考：5 ChatGPT codes that edit your pictures for you 📸 Upload your photo, type the code, done: /studioquality fixes lighting and sharpness /lifestyleshot puts your p（TikTok，累计 255,045 播放，发布 2026-11-20）。不直接验证该建议。 来源：https://www.tiktok.com/@global_techgirl/video/7710326953349319959"
         },
         {
           "h": "AI 修图看不出痕迹？放大细节再判断",
-          "p": "对比边缘、反光、阴影和细节，不夸大修复能力。 题材参考：Create Social Media Post Designs Using ChatGPT | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 146,514 播放，发布 2025-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=gpCx3K3kI4k"
+          "p": "对比边缘、反光、阴影和细节，不夸大修复能力。 题材参考：How to Make & Edit Images with ChatGPT for Beginners（YouTube，累计 499,297 播放，发布 2025-03-26）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=JKQCWSVqNYc"
         },
         {
           "h": "换背景之后哪里穿帮？实测光影和边缘",
-          "p": "对比边缘、反光、阴影和细节，不夸大修复能力。 题材参考：Create Social Media Post Designs Using Google Gemini | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 41,605 播放，发布 2026-03-09）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=uHzFG9qaj6E"
+          "p": "对比边缘、反光、阴影和细节，不夸大修复能力。 题材参考：Create Social Media Post Designs Using ChatGPT | (AI Product Photoshoot + Design Tutorial)（YouTube，累计 146,682 播放，发布 2025-12-05）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=gpCx3K3kI4k"
         }
       ]
     },
     "coding": {
       "name": "AI 编程与自动化",
-      "generated": "2026-12-16T20:00:08+08:00",
+      "generated": "2026-12-17T14:48:07+08:00",
       "fresh": true,
       "topics": [
         {
           "h": "用 AI 做一个小工具：从需求到真正运行",
-          "p": "展示环境、代码、运行结果和失败修复，避免只展示生成过程。 题材参考：From Zero to Your First AI Agent in 25 Minutes (No Coding)（YouTube，累计 4,784,780 播放，发布 2025-05-21）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EH5jx5qPabU"
+          "p": "展示环境、代码、运行结果和失败修复，避免只展示生成过程。 题材参考：From Zero to Your First AI Agent in 25 Minutes (No Coding)（YouTube，累计 4,789,933 播放，发布 2025-05-21）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EH5jx5qPabU"
         },
         {
           "h": "AI 写完代码不等于能用：用测试找出问题",
-          "p": "展示环境、代码、运行结果和失败修复，避免只展示生成过程。 题材参考：Claude Code - Full Tutorial for Beginners（YouTube，累计 2,150,887 播放，发布 2026-02-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=ntDIxaeo3Wg"
+          "p": "展示环境、代码、运行结果和失败修复，避免只展示生成过程。 题材参考：Claude Code - Full Tutorial for Beginners（YouTube，累计 2,153,723 播放，发布 2026-02-27）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=ntDIxaeo3Wg"
         },
         {
           "h": "AI 智能体如何完成一个实际任务？完整记录",
-          "p": "明确输入、工具权限、停止条件和人工验收点。 题材参考：AI Agents, Clearly Explained（YouTube，累计 5,972,059 播放，发布 2025-04-08）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=FwOTs4UxQS4"
+          "p": "明确输入、工具权限、停止条件和人工验收点。 题材参考：AI Agents, Clearly Explained（YouTube，累计 5,977,319 播放，发布 2025-04-08）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=FwOTs4UxQS4"
         },
         {
           "h": "一个智能体够不够？用同一任务对比流程",
-          "p": "明确输入、工具权限、停止条件和人工验收点。 题材参考：From Zero to Your First AI Agent in 25 Minutes (No Coding)（YouTube，累计 4,784,780 播放，发布 2025-05-21）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EH5jx5qPabU"
+          "p": "明确输入、工具权限、停止条件和人工验收点。 题材参考：From Zero to Your First AI Agent in 25 Minutes (No Coding)（YouTube，累计 4,789,933 播放，发布 2025-05-21）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=EH5jx5qPabU"
         },
         {
           "h": "把重复操作做成自动化：从触发到结果检查",
-          "p": "使用模拟数据演示触发、处理、错误分支及结果校验。 题材参考：4 AI Agents To Automate 99% Of Your Life（YouTube，累计 2,836,344 播放，发布 2026-07-30）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=TL8V41Ea6oM"
+          "p": "使用模拟数据演示触发、处理、错误分支及结果校验。 题材参考：My New AI Coding Workflow To Build Apps Fast (Goodbye Cursor, Hello Claude Code)（YouTube，累计 241,655 播放，发布 2025-07-10）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=wsIb_EdhcY8"
         },
         {
           "h": "自动化流程失败怎么办？补上重试和告警",
-          "p": "使用模拟数据演示触发、处理、错误分支及结果校验。 题材参考：From Zero to Your First Agentic AI Workflow in 26 Minutes (Claude Code)（YouTube，累计 317,607 播放，发布 2026-02-23）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=tDGiWn0flK8"
+          "p": "使用模拟数据演示触发、处理、错误分支及结果校验。 题材参考：n8n Tutorial for Beginners 2026: How to Build AI Agents（YouTube，累计 120,459 播放，发布 2025-12-04）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=TKnaDGpN7Ns"
         },
         {
           "h": "零基础用 AI 做网页：完成部署才算结束",
-          "p": "演示需求、界面、测试、部署与移动端使用，记录门槛。 题材参考：Building AI Agents that actually work (Full Course)（YouTube，累计 944,179 播放，发布 2026-03-17）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=eA9Zf2-qYYM"
+          "p": "演示需求、界面、测试、部署与移动端使用，记录门槛。 题材参考：900+ hours of Learning Claude Code/Cursor in 10 minutes（YouTube，累计 605,284 播放，发布 2026-01-26）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=iltdFNpl73I"
         },
         {
           "h": "AI 生成的应用能上手机吗？从页面到实际使用",
-          "p": "演示需求、界面、测试、部署与移动端使用，记录门槛。 题材参考：900+ hours of Learning Claude Code/Cursor in 10 minutes（YouTube，累计 605,038 播放，发布 2026-01-26）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=iltdFNpl73I"
+          "p": "演示需求、界面、测试、部署与移动端使用，记录门槛。 题材参考：Learn 80% of Claude Code in 10 Minutes (2026 Tutorial)（YouTube，累计 528,226 播放，发布 2026-01-07）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=3aKVArutiIU"
         },
         {
           "h": "AI 修复报错为什么越修越乱？先做最小复现",
-          "p": "展示可复现错误、修改差异和回归测试。 题材参考：The best AI tool for every job: Writing emails → ChatGPT Turning notes into a plan → Claude Making a study guide → NotebookLM Researching competitors → Perplexi（TikTok，累计 1,237,614 播放，发布 2026-10-25）。不直接验证该建议。 来源：https://www.tiktok.com/@maverickgpt/video/7700444273329671455"
+          "p": "展示可复现错误、修改差异和回归测试。 题材参考：Teamily Tutorial 2026: I Fixed a Client Script With 3 AI Agents in 3 Minutes（YouTube，累计 4,890 播放，发布 2026-12-16）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=7bgeOHsSOqg"
         },
         {
           "h": "让 AI 改代码前，先把验收条件写清楚",
-          "p": "展示可复现错误、修改差异和回归测试。 题材参考：The best AI tool for every job: Writing emails → ChatGPT Turning notes into a plan → Claude Making a study guide → NotebookLM Researching competitors → Perplexi（TikTok，累计 1,237,614 播放，发布 2026-10-25）。不直接验证该建议。 来源：https://www.tiktok.com/@maverickgpt/video/7700444273329671455"
+          "p": "展示可复现错误、修改差异和回归测试。 题材参考：Teamily Tutorial 2026: I Fixed a Client Script With 3 AI Agents in 3 Minutes（YouTube，累计 4,890 播放，发布 2026-12-16）。不直接验证该建议。 来源：https://www.youtube.com/watch?v=7bgeOHsSOqg"
         }
       ]
     }
