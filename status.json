@@ -1,54 +1,54 @@
 {
-  "last_attempt": "2026-12-17T14:48:07.862439+08:00",
+  "last_attempt": "2026-12-18T14:05:10.389091+08:00",
   "mode": "rule-based",
   "tracks": {
     "office": {
       "name": "AI 办公提效",
-      "last_success": "2026-12-17T14:48:07+08:00",
+      "last_success": "2026-12-18T14:05:10+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
         "yt": 20,
         "tt": 6,
-        "rd": 9
+        "rd": 8
       },
       "topics": 10
     },
     "video": {
       "name": "AI 视频与自媒体",
-      "last_success": "2026-12-17T14:48:07+08:00",
+      "last_success": "2026-12-18T14:05:10+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
         "yt": 20,
-        "tt": 8,
+        "tt": 9,
         "rd": 9
       },
-      "topics": 10
+      "topics": 8
     },
     "design": {
       "name": "AI 绘画与设计",
-      "last_success": "2026-12-17T14:48:07+08:00",
+      "last_success": "2026-12-18T14:05:10+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
-        "yt": 15,
-        "tt": 7,
-        "rd": 9
+        "yt": 16,
+        "tt": 9,
+        "rd": 10
       },
       "topics": 10
     },
     "coding": {
       "name": "AI 编程与自动化",
-      "last_success": "2026-12-17T14:48:07+08:00",
+      "last_success": "2026-12-18T14:05:10+08:00",
       "fresh": true,
       "notes": [],
       "counts": {
         "yt": 20,
-        "tt": 8,
-        "rd": 8
+        "tt": 4,
+        "rd": 7
       },
-      "topics": 10
+      "topics": 8
     }
   },
   "calls": 24,
